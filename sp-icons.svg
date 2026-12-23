@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="sp-icon-search" viewBox="0 0 24 24">
+    <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="m15.5 15.5 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="sp-icon-profile" viewBox="0 0 24 24">
+    <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="sp-icon-comparison" viewBox="0 0 24 24">
+    <rect x="3" y="12" width="4" height="9" fill="none" stroke="currentColor" stroke-width="2"/>
+    <rect x="10" y="3" width="4" height="18" fill="none" stroke="currentColor" stroke-width="2"/>
+    <rect x="17" y="8" width="4" height="13" fill="none" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+  <symbol id="sp-icon-favorite" viewBox="0 0 24 24">
+    <path d="M20.8 4.9a5.5 5.5 0 0 0-7.8 0L12 6l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.3a5.5 5.5 0 0 0 0-7.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="sp-icon-basket" viewBox="0 0 24 24">
+    <path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.4L21 8H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="9.5" cy="20" r="1.2" fill="currentColor"/>
+    <circle cx="18" cy="20" r="1.2" fill="currentColor"/>
+  </symbol>
+  <symbol id="sp-icon-chevron-down" viewBox="0 0 14 8">
+    <polyline points="1 1 7 7 13 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="sp-icon-chevron-right" viewBox="0 0 16 16">
+    <polyline points="5 1 12 8 5 15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="sp-icon-mail" viewBox="0 0 24 24">
+    <rect x="3" y="5" width="18" height="14" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="sp-icon-carousel-arrow" viewBox="0 0 50 50">
+    <circle cx="25" cy="25" r="24" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="m29 15-10 10 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="sp-icon-chevron-up" viewBox="0 0 8 14">
+    <polyline points="1 13 4 1 7 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
